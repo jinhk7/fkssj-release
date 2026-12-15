@@ -4,7 +4,11 @@
 
 这里仅分发《疯狂水世界》辅助的 APK、配套更新文件和使用说明，不提供源码。手机或模拟器安装后即可用悬浮球操作，无需 Root、ADB 或电脑。
 
+[使用说明与国内镜像高速下载](https://fkssj.imalways.online/doc) · [网页控制台](https://fkssj.imalways.online)
+
 ## [下载最新正式版](https://github.com/jinhk7/fkssj-release/releases/latest)
+
+国内用户可直接前往[发布网站](https://fkssj.imalways.online/doc)，通过国内镜像高速下载 APK，也可在线查看使用说明。
 
 | 你的设备 | 在下载页选择 |
 | --- | --- |
